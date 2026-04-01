@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+dist/
+build/
+.env
+*.log
+
+# Large training artifacts (not needed to run the dashboard)
+deep/artifacts/
+deep/artifacts_deep/
+deep/artifacts_deep_hier/
+deep/artifacts_deep_hier_v2/
+pipeline_v3/artifacts/
+
+# Large feature files
+data/features/
+data/splits/
