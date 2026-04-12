@@ -1185,15 +1185,6 @@ with st.sidebar:
         label_visibility="collapsed",
     )
 
-    st.markdown("---")
-    st.markdown("""
-    <div style="text-align:center; padding:8px 0;">
-        <span style="color: var(--text-muted); font-size:0.7rem;">
-        WeldGuard v4.0 -- Therness Hackathon 2026<br>
-        Politecnico di Torino
-        </span>
-    </div>
-    """, unsafe_allow_html=True)
 
 
 # ══════════════════════════════════════════════════════
@@ -1278,9 +1269,6 @@ if page == "Dashboard":
     </div>
     """, unsafe_allow_html=True)
 
-    # Footer
-    st.markdown('<div class="app-footer">WeldGuard v4.0 -- Multimodal Weld Quality Assessment Platform</div>',
-                unsafe_allow_html=True)
 
 
 # ══════════════════════════════════════════════════════
@@ -3182,6 +3170,3 @@ elif page == "Real-Time Detection":
                 st.rerun()
 
 
-# ── Footer ──
-st.markdown('<div class="app-footer">WeldGuard v4.0 -- Multimodal Weld Quality Assessment -- Therness Hackathon 2026</div>',
-            unsafe_allow_html=True)
